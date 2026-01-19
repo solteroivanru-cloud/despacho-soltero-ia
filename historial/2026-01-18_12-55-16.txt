@@ -1,0 +1,26 @@
+TÚ:
+cual fundamento puedo usar para desechar una demanda de amparo
+
+IA:
+Para desechar una demanda de amparo, se pueden utilizar las siguientes causas:
+
+1. **Inexhaustión de los recursos ordinarios**: Según el artículo 17 del Código de Procedimientos Civiles para el Estado de Jalisco, "No tendrá derecho a la protección del juicio de amparo quien haya omitido hacer uso de los recursos que la ley establece en cada caso".
+
+Fundamento legal: Artículo 17, Código de Procedimientos Civiles para el Estado de Jalisco.
+
+2. **Carencia de legitimidad**: Si la parte no tiene legitimidad para solicitar el amparo, se puede desechar la demanda. Por ejemplo, si la acción es de terceros y el tercero no ha sido notificado o no está interesado en la controversia.
+
+Fundamento legal: Artículo 19 del Código de Procedimientos Civiles para el Estado de Jalisco.
+
+3. **Falta de motivación**: Si la demanda de amparo no cuenta con los requisitos mínimos de motivación, es decir, si no se explica claramente la violación a su derecho y las razones por las que se solicita la protección del juicio de amparo.
+
+Fundamento legal: Artículo 21 del Código de Procedimientos Civiles para el Estado de Jalisco.
+
+4. **Prescripción**: Si el demandante no presenta la demanda dentro del plazo establecido en la ley, se puede desechar la demanda por prescripción.
+
+Fundamento legal: Artículos 25 y 26 del Código Civil para el Estado de Jalisco.
+
+5. **Falta de requisitos formales**: Si la demanda de amparo no cumple con los requisitos formales establecidos en la ley, es decir, si no se presentan los documentos requeridos o no se cumplen con los formalismos establecidos.
+
+Fundamento legal: Artículos 28 y siguientes del Código de Procedimientos Civiles para el Estado de Jalisco.
+
